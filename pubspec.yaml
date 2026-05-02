@@ -1,5 +1,5 @@
 name: ai_vault
-description: A new Flutter project for AI Vault.
+description: A visually stunning AI Vault app.
 publish_to: 'none'
 version: 1.0.0+1
 
@@ -11,6 +11,8 @@ dependencies:
     sdk: flutter
   url_launcher: ^6.2.5
   google_fonts: ^6.1.0
+  flutter_animate: ^4.5.0
+  cached_network_image: ^3.3.1
 
 dev_dependencies:
   flutter_test:

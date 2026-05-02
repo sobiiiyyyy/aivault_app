@@ -4,6 +4,7 @@ class AIToolModel {
   final String categoryId;
   final String description;
   final String url;
+  final String logoUrl;
   bool isFavorite;
 
   AIToolModel({
@@ -12,6 +13,7 @@ class AIToolModel {
     required this.categoryId,
     required this.description,
     required this.url,
+    required this.logoUrl,
     this.isFavorite = false,
   });
 }
